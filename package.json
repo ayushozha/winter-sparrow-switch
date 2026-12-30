@@ -1,0 +1,17 @@
+{
+  "name": "winter-sparrow-switch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Take a tiny sparrow across a row of windblown branches without missing breakfast.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/sparrow-switch/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/sparrow-switch/rules.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py sparrow-switch"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
